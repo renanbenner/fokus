@@ -12,6 +12,33 @@
         <img src="./public/logo.png" alt="logo" />
       </h1>
     </header>
+    <main>
+      <section aria-label="Banner">
+        <h2>Otimize sua produtividade, mergulhe no que importa</h2>
+        <img
+          src="./public/mode-1.png"
+          alt="Homem de costas com um fone de ouvido de baixo d'água"
+        />
+      </section>
+      <section aria-label="Timer">
+        <div role="tablist" aria-label="Time de Timer">
+          <button role="tab" type="button" aria-selected="true">Foco</button>
+          <button role="tab" type="button" aria-selected="false">
+            Descanso Curto
+          </button>
+          <button role="tab" type="button" aria-selected="false">
+            Descanso Longo
+          </button>
+        </div>
+        <span role="timer" aria-live="polite" aria-label="Tempo restante">
+          00:25
+        </span>
+        <label for="">
+          <input type="checkbox" id="checkbox-musica" /> Música
+        </label>
+        <button>Começar</button>
+      </section>
+    </main>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
