@@ -4,41 +4,81 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css" />
     <title>Fokus</title>
   </head>
-  <body>
+  <body class="page">
     <header>
-      <h1>
+      <a href="#main-content" class="skip-link"
+        >Pular para o conetúdo principal</a
+      >
+      <h1 class="logo">
         <img src="./public/logo.png" alt="logo" />
       </h1>
     </header>
-    <main>
-      <section aria-label="Banner">
-        <h2>Otimize sua produtividade, mergulhe no que importa</h2>
+    <main id="main-content">
+      <section aria-label="Banner" class="banner">
+        <h2 class="banner__title">
+          Otimize sua produtividade,
+          <strong class="banner__title--highlight"
+            >mergulhe no que importa</strong
+          >
+        </h2>
         <img
           src="./public/mode-1.png"
           alt="Homem de costas com um fone de ouvido de baixo d'água"
         />
       </section>
-      <section aria-label="Timer">
-        <div role="tablist" aria-label="Time de Timer">
-          <button role="tab" type="button" aria-selected="true">Foco</button>
-          <button role="tab" type="button" aria-selected="false">
+      <section aria-label="Timer" class="timer-card">
+        <div role="tablist" aria-label="Time de Timer" class="timer-card__tab">
+          <button
+            role="tab"
+            type="button"
+            aria-selected="true"
+            class="timer-card__tab timer-card__tab--active"
+          >
+            Foco
+          </button>
+          <button
+            role="tab"
+            type="button"
+            aria-selected="false"
+            class="timer-card__tab"
+          >
             Descanso Curto
           </button>
-          <button role="tab" type="button" aria-selected="false">
+          <button
+            role="tab"
+            type="button"
+            aria-selected="false"
+            class="timer-card__tab"
+          >
             Descanso Longo
           </button>
         </div>
-        <span role="timer" aria-live="polite" aria-label="Tempo restante">
-          00:25
-        </span>
-        <label for="">
-          <input type="checkbox" id="checkbox-musica" /> Música
+        <div class="timer-card__display">
+          <span
+            role="timer"
+            aria-live="polite"
+            aria-label="Tempo restante"
+            class="timer-card__time"
+          >
+            00:25
+          </span>
+        </div>
+
+        <label for="tooggle-music" class="music-toggle">
+          <input
+            type="checkbox"
+            id="checkbox-musica"
+            id="tooggle-music"
+            class="music-toggle__input"
+          />
+          Música
         </label>
-        <button>Começar</button>
+        <form class="timer-card__form"><button>Começar</button></form>
       </section>
     </main>
-    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="./src/main.js"></script>
   </body>
 </html>
